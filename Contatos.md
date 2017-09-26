@@ -1,7 +1,7 @@
 Site Oficial:[http://camilayahn.com.br/tudo-sobre-como-atualizar-whatsapp/](http://camilayahn.com.br/tudo-sobre-como-atualizar-whatsapp/) <br/>
 Facebook: [https://www.facebook.com/Paulo-Carvalho-Atualizar-Whatsapp-1964167323830261/](https://www.facebook.com/Paulo-Carvalho-Atualizar-Whatsapp-1964167323830261/) <br/>
-Instagram:[https://www.instagram.com/paulosccontato/?hl=pt-br](https://www.instagram.com/paulosccontato/?hl=pt-br) 
-Twitter:   [LINK](LINK)<br/>
+Instagram:[https://www.instagram.com/paulosccontato/?hl=pt-br](https://www.instagram.com/paulosccontato/?hl=pt-br) <br/>
+Twitter:[LINK](LINK)<br/>
 About.me:[https://about.me/paulo.c](https://about.me/paulo.c)  <br/>
 Google Plus:[https://plus.google.com/u/0/collection/Uf_oEE](https://plus.google.com/u/0/collection/Uf_oEE) <br/>
 Youtube:[https://youtu.be/ZoVFRC1g8Ow](https://youtu.be/ZoVFRC1g8Ow) <br/>
